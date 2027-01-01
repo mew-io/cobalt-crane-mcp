@@ -1,5 +1,7 @@
 # Cobalt Crane MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mew-io-cobalt-crane-mcp-0e010da3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mew-io-cobalt-crane-mcp-0e010da3)
+
 <img src="logo.png" alt="Cobalt Crane" width="96" align="right">
 
 **Hand AI agents work from the chat you're already in, and get it back finished.**
