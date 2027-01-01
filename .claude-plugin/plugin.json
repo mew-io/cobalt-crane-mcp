@@ -1,0 +1,26 @@
+{
+  "name": "cobaltcrane",
+  "version": "1.0.0",
+  "description": "File a ticket for an AI agent, answer its questions and see what needs you, from your chat.",
+  "author": {
+    "name": "Cobalt Crane",
+    "url": "https://cobaltcrane.com"
+  },
+  "homepage": "https://cobaltcrane.com/product/ai-apps",
+  "repository": "https://github.com/mew-io/cobalt-crane-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "tickets",
+    "task-management",
+    "productivity",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://cobaltcrane.com/privacy",
+  "mcpServers": {
+    "cobaltcrane": {
+      "type": "http",
+      "url": "https://cobaltcrane.com/mcp"
+    }
+  }
+}

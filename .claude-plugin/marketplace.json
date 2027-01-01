@@ -1,0 +1,15 @@
+{
+  "name": "cobaltcrane",
+  "description": "Cobalt Crane's MCP server for Claude Code.",
+  "owner": {
+    "name": "Cobalt Crane",
+    "url": "https://cobaltcrane.com"
+  },
+  "plugins": [
+    {
+      "name": "cobaltcrane",
+      "source": "./",
+      "description": "File a ticket for an AI agent, answer its questions and see what needs you, from your chat."
+    }
+  ]
+}
